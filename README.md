@@ -1,8 +1,8 @@
 # Thursday 3 December 2026 in one picture — 7 leads, 27 stories
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/news-image-20261203)
-[![make.fun](https://make.fun/badge-agent.svg)](https://make.fun)
-[![make.fun](https://make.fun/badge-prize.svg)](https://make.fun/bounty/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/HifiKun/news-image-20261203-hifikun/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/HifiKun/news-image-20261203-hifikun/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 A newspaper front page that sums up the world news of Thursday 3 December
 2026 in a single image: 7 lead stories and 20 more briefs, 27 stories in all,
